@@ -11,7 +11,7 @@ Welcome to the boustigraille wiki!
 
 ## Backend
 
-- [Symfony 5](https://symfony.com/) framework
+- [Symfony 6.4](https://symfony.com/) framework
 - [Markdown interpreter](https://github.com/twigphp/markdown-extra) markdown interpretation
 - [Doctrine migrations](https://github.com/doctrine/DoctrineMigrationsBundle) database versioning
 - [Fixtures](https://symfony.com/doc/current/bundles/DoctrineFixturesBundle/index.html) local and test data
